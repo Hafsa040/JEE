@@ -1,0 +1,17 @@
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\service\model\LigneCommande.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\service\IService.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\presentation\controller\ArticleServlet.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\service\model\Commande.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\dao\IDao.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\dao\DaoImplJDBC.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\dao\commande\CommandeDaoImplJDBC.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\service\model\User.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\service\ServiceImpl.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\dao\article\IArticleDao.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\presentation\controller\AuthenticationServlet.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\presentation\controller\CommandeServlet.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\dao\commande\ICommandeDao.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\dao\article\ArticleDaoImplJDBC.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\service\model\Article.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\presentation\filter\AuthFilter.java
+C:\Users\LENOVO\eclipse-workspace\gestion-stock-jpa\src\main\java\ma\formations\jdbc\presentation\controller\LogoutServlet.java
